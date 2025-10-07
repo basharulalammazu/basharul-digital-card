@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basharul - Alam - Mazu - Digital Business Card</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="business-card" role="main" aria-label="Digital Business Card">
+      <header class="card-header">
+        <div class="profile-image" role="img" aria-label="Profile avatar">
+          👨‍💼
+        </div>
+        <h1 class="name">Basharul - Alam - Mazu</h1>
+        <p class="title">Senior Web Developer & UI/UX Designer</p>
+      </header>
+
+      <div class="card-body">
+        <section class="info-section" aria-labelledby="personal-info">
+          <h2 class="section-title" id="personal-info">
+            📋 Personal Information
+          </h2>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">📧</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('basharulalam6@gmail.com', 'Email copied!')"
+              aria-label="Copy email address to clipboard"
+              tabindex="0"
+            >
+              basharulalam6@gmail.com
+            </button>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">📱</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('+1 (555) 123-4567', 'Phone number copied!')"
+              aria-label="Copy phone number to clipboard"
+              tabindex="0"
+            >
+              +1 (555) 123-4567
+            </button>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">📍</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('San Francisco, CA', 'Location copied!')"
+              aria-label="Copy location to clipboard"
+              tabindex="0"
+            >
+              San Francisco, CA
+            </button>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">🌐</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('https://basharulalammazu.github.io', 'Website copied!')"
+              aria-label="Copy website URL to clipboard"
+              tabindex="0"
+            >
+              Personal Website
+            </button>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">🌐</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('https://basharulalammazu.github.io/basharulalammazuhub/', 'Portfolio copied!')"
+              aria-label="Copy portfolio URL to clipboard"
+              tabindex="0"
+            >
+              Portfolio
+            </button>
+          </div>
+          <div class="info-item">
+            <div class="info-icon" aria-hidden="true">🩸</div>
+            <button
+              class="clickable"
+              onclick="copyToClipboard('O+', 'Blood group copied!')"
+              aria-label="Copy blood group to clipboard"
+              tabindex="0"
+            >
+              Blood Group: O+
+            </button>
+          </div>
+        </section>
+
+        <section class="info-section" aria-labelledby="about-me">
+          <h2 class="section-title" id="about-me">💭 About Me</h2>
+          <div class="bio">
+            Passionate web developer with 5+ years of experience creating
+            beautiful, functional digital experiences. I specialize in React,
+            Node.js, and modern web technologies.
+          </div>
+        </section>
+
+        <section class="info-section" aria-labelledby="skills">
+          <h2 class="section-title" id="skills">🚀 Skills & Expertise</h2>
+          <div class="skills-grid">
+            <div class="skill-item">Frontend Development</div>
+            <div class="skill-item">React & Vue.js</div>
+            <div class="skill-item">Node.js & Express</div>
+            <div class="skill-item">UI/UX Design</div>
+            <div class="skill-item">MongoDB & SQL</div>
+            <div class="skill-item">Cloud Services</div>
+          </div>
+        </section>
+
+        <section class="info-section" aria-labelledby="achievements">
+          <h2 class="section-title" id="achievements">🏆 Achievements</h2>
+          <div class="achievement-item">
+            <div class="achievement-icon">🥇</div>
+            <div class="achievement-text">
+              <strong>Best Developer Award 2023</strong><br />
+              <small>Tech Innovation Conference</small>
+            </div>
+          </div>
+          <div class="achievement-item">
+            <div class="achievement-icon">📈</div>
+            <div class="achievement-text">
+              <strong>50+ Projects Completed</strong><br />
+              <small>Across various industries</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="info-section" aria-labelledby="social-links">
+          <h2 class="section-title" id="social-links">🔗 Connect With Me</h2>
+          <div class="social-links">
+            <a
+              href="https://linkedin.com/in/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">💼</div>
+              <div class="social-label">LinkedIn</div>
+            </a>
+            <a
+              href="https://facebook.com/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">📘</div>
+              <div class="social-label">Facebook</div>
+            </a>
+            <a
+              href="https://x.com/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">❌</div>
+              <div class="social-label">X (Twitter)</div>
+            </a>
+            <a
+              href="https://wa.me/15551234567"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">💬</div>
+              <div class="social-label">WhatsApp</div>
+            </a>
+            <a
+              href="https://instagram.com/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">📸</div>
+              <div class="social-label">Instagram</div>
+            </a>
+            <a
+              href="https://github.com/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">💻</div>
+              <div class="social-label">GitHub</div>
+            </a>
+            <a
+              href="https://youtube.com/@alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">📺</div>
+              <div class="social-label">YouTube</div>
+            </a>
+            <a
+              href="https://tiktok.com/@alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">🎵</div>
+              <div class="social-label">TikTok</div>
+            </a>
+            <a
+              href="https://telegram.me/alexjohnson"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+            >
+              <div class="social-icon">✈️</div>
+              <div class="social-label">Telegram</div>
+            </a>
+          </div>
+        </section>
+
+        <div class="action-buttons" role="group" aria-label="Contact actions">
+          <button
+            class="contact-button"
+            onclick="handleContact()"
+            aria-label="Send email to Basharul - Alam - Mazu"
+          >
+            📞 Get In Touch
+          </button>
+          <button
+            class="secondary-button"
+            onclick="generateQR()"
+            aria-label="Generate QR code"
+          >
+            🔳 Generate QR
+          </button>
+          <button
+            class="secondary-button"
+            onclick="downloadVCard()"
+            aria-label="Download vCard"
+          >
+            💾 Download vCard
+          </button>
+        </div>
+
+        <!-- Hidden QR container used by JS; added to avoid null selections -->
+        <div id="qr-container" class="qr-container" style="display: none">
+          <div class="qr-header">
+            <h3>QR Code</h3>
+            <button class="close-qr" onclick="closeQR()" aria-label="Close QR">
+              ✖
+            </button>
+          </div>
+          <div id="qr-code"></div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
